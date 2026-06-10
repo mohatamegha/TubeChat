@@ -95,7 +95,3 @@ uvicorn backend.api:app --reload
 * Multi-video support
 * Streaming responses
 * Better chat persistence
-
-## Demo
-
-Load a YouTube video, build a knowledge base from its transcript, and ask questions in natural language without watching the entire video.
