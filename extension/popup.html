@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube Chat</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>YouTube Chat</h1>
+        <p>Chat with the current video</p>
+      </div>
+
+      <button id="loadBtn">
+        Load Current Video
+      </button>
+
+      <div id="status"></div>
+
+      <!-- <div class="chat-section"> -->
+        <div id="chat-container"></div>
+
+        <div class="input-section">
+
+            <textarea
+                id="question"
+                placeholder="Ask about this video..."
+            ></textarea>
+
+            <button id="askBtn">
+                Send
+            </button>
+
+        </div>
+      <!-- </div> -->
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
